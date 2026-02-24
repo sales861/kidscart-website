@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KidsCart – Little Styles for Little Smiles | Trendy Kids Wear India</title>
+  <meta name="description" content="KidsCart offers trendy & elegant kids wear for children across India. Free pan-India delivery. Shop the latest kids fashion – frocks, dresses, ethnic wear & more. Based in Kondotty." />
+  <meta name="keywords" content="kids wear online India, children dresses online, kids frocks, kids ethnic wear, baby clothes India, kids fashion Kondotty, kids cart, kidscart" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="KidsCart" />
+  <link rel="canonical" href="https://kidscart.kids/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="KidsCart – Little Styles for Little Smiles" />
+  <meta property="og:description" content="Trendy & Elegant Kids Wear. Pan India Free Delivery. Shop now!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kidscart.kids/" />
+  <meta property="og:image" content="https://kidscart.kids/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KidsCart – Little Styles for Little Smiles" />
+  <meta name="twitter:description" content="Trendy & Elegant Kids Wear. Pan India Free Delivery." />
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "KidsCart",
+    "description": "Trendy & Elegant Kids Wear – Little Styles for Little Smiles",
+    "url": "https://kidscart.kids",
+    "telephone": "+919497596110",
+    "email": "info@kidscart.kids",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kondotty",
+      "addressRegion": "Kerala",
+      "addressCountry": "IN"
+    },
+    "sameAs": ["https://www.instagram.com/kids_cart.kids/"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --purple: #7B2D8B;
+      --purple-dark: #5a1f68;
+      --purple-light: #9B3DAB;
+      --gold: #F5A623;
+      --gold-light: #FFD580;
+      --white: #ffffff;
+      --soft: #FDF4FF;
+      --text: #2d1b33;
+      --text-light: #6b4c75;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--white);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* ── NAVBAR ── */
+    nav {
+      position: fixed; top: 0; width: 100%; z-index: 100;
+      background: rgba(123,45,139,0.97);
+      backdrop-filter: blur(12px);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.9rem 2rem;
+      box-shadow: 0 2px 20px rgba(123,45,139,0.3);
+    }
+    .nav-logo {
+      display: flex; align-items: center; gap: 0.6rem;
+      text-decoration: none;
+    }
+    .nav-logo-icon {
+      width: 42px; height: 42px;
+    }
+    .nav-logo-text {
+      font-family: 'Baloo 2', cursive;
+      font-size: 1.5rem; font-weight: 800;
+      color: var(--white);
+      letter-spacing: -0.5px;
+    }
+    .nav-logo-text span { color: var(--gold); }
+    .nav-links {
+      display: flex; gap: 2rem; list-style: none;
+    }
+    .nav-links a {
+      color: rgba(255,255,255,0.85); text-decoration: none;
+      font-weight: 600; font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold);
+      color: var(--purple-dark) !important;
+      padding: 0.5rem 1.2rem;
+      border-radius: 50px;
+      font-weight: 800 !important;
+      transition: transform 0.2s, box-shadow 0.2s !important;
+    }
+    .nav-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(245,166,35,0.5);
+      color: var(--purple-dark) !important;
+    }
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px; cursor: pointer;
+    }
+    .hamburger span {
+      width: 25px; height: 3px; background: white; border-radius: 3px;
+      transition: 0.3s;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--purple-dark) 0%, var(--purple) 50%, var(--purple-light) 100%);
+      display: flex; align-items: center; justify-content: center;
+      text-align: center;
+      padding: 8rem 2rem 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(circle at 20% 50%, rgba(245,166,35,0.15) 0%, transparent 50%),
+                  radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 40%);
+    }
+    .hero-bubbles {
+      position: absolute; inset: 0; overflow: hidden; pointer-events: none;
+    }
+    .bubble {
+      position: absolute; border-radius: 50%;
+      background: rgba(245,166,35,0.1);
+      animation: float 6s ease-in-out infinite;
+    }
+    .bubble:nth-child(1) { width: 80px; height: 80px; top: 15%; left: 8%; animation-delay: 0s; }
+    .bubble:nth-child(2) { width: 50px; height: 50px; top: 60%; left: 5%; animation-delay: 1s; }
+    .bubble:nth-child(3) { width: 120px; height: 120px; top: 20%; right: 10%; animation-delay: 2s; }
+    .bubble:nth-child(4) { width: 40px; height: 40px; top: 70%; right: 15%; animation-delay: 0.5s; }
+    .bubble:nth-child(5) { width: 60px; height: 60px; top: 40%; right: 5%; animation-delay: 1.5s; }
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-20px) rotate(5deg); }
+    }
+
+    .hero-content { position: relative; z-index: 1; max-width: 750px; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(245,166,35,0.2);
+      border: 1px solid rgba(245,166,35,0.5);
+      color: var(--gold-light);
+      padding: 0.4rem 1.2rem;
+      border-radius: 50px;
+      font-size: 0.85rem; font-weight: 700;
+      letter-spacing: 1px; text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      animation: fadeInDown 0.6s ease;
+    }
+    .hero h1 {
+      font-family: 'Baloo 2', cursive;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      animation: fadeInUp 0.7s ease 0.1s both;
+    }
+    .hero h1 span { color: var(--gold); }
+    .hero-tagline {
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 0.8rem;
+      font-weight: 600;
+      animation: fadeInUp 0.7s ease 0.2s both;
+    }
+    .hero-sub {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 2.5rem;
+      animation: fadeInUp 0.7s ease 0.3s both;
+    }
+    .hero-buttons {
+      display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
+      animation: fadeInUp 0.7s ease 0.4s both;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: var(--purple-dark);
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      font-weight: 800; font-size: 1rem;
+      text-decoration: none;
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      box-shadow: 0 4px 20px rgba(245,166,35,0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(245,166,35,0.5);
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,0.15);
+      color: var(--white);
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      font-weight: 700; font-size: 1rem;
+      text-decoration: none;
+      border: 2px solid rgba(255,255,255,0.3);
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.25);
+      border-color: rgba(255,255,255,0.6);
+    }
+    .hero-stats {
+      display: flex; justify-content: center; gap: 3rem;
+      margin-top: 3rem; flex-wrap: wrap;
+      animation: fadeInUp 0.7s ease 0.5s both;
+    }
+    .stat { text-align: center; }
+    .stat-number {
+      font-family: 'Baloo 2', cursive;
+      font-size: 1.8rem; font-weight: 800;
+      color: var(--gold);
+    }
+    .stat-label {
+      font-size: 0.8rem; color: rgba(255,255,255,0.7);
+      font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;
+    }
+
+    /* ── ANNOUNCEMENT BAR ── */
+    .announcement {
+      background: var(--gold);
+      color: var(--purple-dark);
+      text-align: center;
+      padding: 0.6rem 1rem;
+      font-weight: 800; font-size: 0.9rem;
+      letter-spacing: 0.3px;
+    }
+    .announcement span { margin: 0 1rem; }
+
+    /* ── SECTIONS ── */
+    section { padding: 5rem 2rem; }
+    .section-header { text-align: center; margin-bottom: 3rem; }
+    .section-tag {
+      display: inline-block;
+      background: rgba(123,45,139,0.1);
+      color: var(--purple);
+      padding: 0.3rem 1rem;
+      border-radius: 50px;
+      font-size: 0.8rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 1px;
+      margin-bottom: 0.8rem;
+    }
+    .section-header h2 {
+      font-family: 'Baloo 2', cursive;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 800; color: var(--text);
+    }
+    .section-header h2 span { color: var(--purple); }
+    .section-header p {
+      color: var(--text-light); margin-top: 0.5rem;
+      font-size: 1rem; max-width: 500px; margin-left: auto; margin-right: auto;
+    }
+
+    /* ── CATEGORIES ── */
+    .categories { background: var(--soft); }
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1.5rem; max-width: 900px; margin: 0 auto;
+    }
+    .category-card {
+      background: white;
+      border-radius: 20px;
+      padding: 2rem 1rem;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.25s, box-shadow 0.25s;
+      box-shadow: 0 2px 15px rgba(123,45,139,0.08);
+      text-decoration: none; color: var(--text);
+    }
+    .category-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 30px rgba(123,45,139,0.18);
+    }
+    .category-emoji { font-size: 2.8rem; margin-bottom: 0.8rem; display: block; }
+    .category-name {
+      font-family: 'Baloo 2', cursive;
+      font-weight: 700; font-size: 1rem; color: var(--purple);
+    }
+    .category-sub { font-size: 0.8rem; color: var(--text-light); margin-top: 0.2rem; }
+
+    /* ── WHY US ── */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem; max-width: 1000px; margin: 0 auto;
+    }
+    .feature-card {
+      background: white;
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 2px 20px rgba(123,45,139,0.07);
+      border: 2px solid transparent;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+    .feature-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+    }
+    .feature-icon {
+      width: 65px; height: 65px;
+      background: linear-gradient(135deg, var(--purple), var(--purple-light));
+      border-radius: 18px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.8rem;
+      margin: 0 auto 1rem;
+    }
+    .feature-card h3 {
+      font-family: 'Baloo 2', cursive;
+      font-weight: 700; color: var(--text); margin-bottom: 0.5rem;
+    }
+    .feature-card p { color: var(--text-light); font-size: 0.9rem; line-height: 1.6; }
+
+    /* ── ABOUT ── */
+    .about { background: linear-gradient(135deg, var(--purple-dark), var(--purple)); }
+    .about-inner {
+      max-width: 800px; margin: 0 auto; text-align: center;
+    }
+    .about .section-tag {
+      background: rgba(245,166,35,0.2);
+      color: var(--gold-light);
+    }
+    .about h2 {
+      font-family: 'Baloo 2', cursive;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 800; color: white; margin-bottom: 1.5rem;
+    }
+    .about h2 span { color: var(--gold); }
+    .about p {
+      color: rgba(255,255,255,0.85);
+      font-size: 1.05rem; line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+    .about-highlights {
+      display: flex; justify-content: center; gap: 2rem;
+      flex-wrap: wrap; margin-top: 2.5rem;
+    }
+    .highlight {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 15px;
+      padding: 1.2rem 1.5rem;
+      text-align: center; min-width: 130px;
+    }
+    .highlight-num {
+      font-family: 'Baloo 2', cursive;
+      font-size: 1.8rem; font-weight: 800; color: var(--gold);
+    }
+    .highlight-text { font-size: 0.8rem; color: rgba(255,255,255,0.75); font-weight: 600; }
+
+    /* ── OFFER BANNER ── */
+    .offer-banner {
+      background: linear-gradient(135deg, var(--gold) 0%, #ffb830 100%);
+      text-align: center; padding: 4rem 2rem;
+    }
+    .offer-banner h2 {
+      font-family: 'Baloo 2', cursive;
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      font-weight: 800; color: var(--purple-dark);
+      margin-bottom: 0.5rem;
+    }
+    .offer-banner p {
+      color: var(--purple-dark); font-size: 1.1rem;
+      font-weight: 600; margin-bottom: 2rem; opacity: 0.85;
+    }
+    .offer-banner .btn-offer {
+      background: var(--purple);
+      color: white;
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      font-weight: 800; font-size: 1.1rem;
+      text-decoration: none;
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      box-shadow: 0 4px 20px rgba(123,45,139,0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .offer-banner .btn-offer:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(123,45,139,0.5);
+    }
+
+    /* ── COMING SOON ── */
+    .coming-soon {
+      background: var(--soft);
+      text-align: center;
+    }
+    .coming-soon-box {
+      max-width: 600px; margin: 0 auto;
+      background: white;
+      border-radius: 24px;
+      padding: 3rem 2rem;
+      box-shadow: 0 4px 30px rgba(123,45,139,0.1);
+      border: 2px dashed rgba(123,45,139,0.2);
+    }
+    .coming-soon-icon { font-size: 3.5rem; margin-bottom: 1rem; }
+    .coming-soon-box h2 {
+      font-family: 'Baloo 2', cursive;
+      font-size: 1.8rem; font-weight: 800;
+      color: var(--purple); margin-bottom: 0.8rem;
+    }
+    .coming-soon-box p {
+      color: var(--text-light); line-height: 1.7; margin-bottom: 1.5rem;
+    }
+    .coming-soon-features {
+      display: flex; flex-wrap: wrap; gap: 0.6rem;
+      justify-content: center; margin-bottom: 1.5rem;
+    }
+    .cs-tag {
+      background: rgba(123,45,139,0.08);
+      color: var(--purple);
+      padding: 0.4rem 0.9rem;
+      border-radius: 50px;
+      font-size: 0.82rem; font-weight: 700;
+    }
+
+    /* ── CONTACT ── */
+    .contact { background: white; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem; max-width: 900px; margin: 0 auto;
+    }
+    .contact-card {
+      background: var(--soft);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      transition: transform 0.2s;
+      text-decoration: none; color: var(--text);
+    }
+    .contact-card:hover { transform: translateY(-4px); }
+    .contact-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .contact-card h3 {
+      font-family: 'Baloo 2', cursive;
+      font-weight: 700; color: var(--purple); margin-bottom: 0.4rem;
+    }
+    .contact-card p { color: var(--text-light); font-size: 0.9rem; }
+    .contact-card .contact-value {
+      font-weight: 700; color: var(--text); margin-top: 0.3rem; font-size: 0.95rem;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--purple-dark);
+      color: rgba(255,255,255,0.7);
+      text-align: center;
+      padding: 2.5rem 2rem;
+    }
+    .footer-logo {
+      font-family: 'Baloo 2', cursive;
+      font-size: 1.5rem; font-weight: 800;
+      color: white; margin-bottom: 0.5rem;
+    }
+    .footer-logo span { color: var(--gold); }
+    footer p { font-size: 0.85rem; margin-bottom: 0.3rem; }
+    .footer-links {
+      display: flex; justify-content: center; gap: 1.5rem;
+      margin: 1rem 0; flex-wrap: wrap;
+    }
+    .footer-links a {
+      color: rgba(255,255,255,0.6); text-decoration: none;
+      font-size: 0.85rem; transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--gold); }
+
+    /* ── WHATSAPP FLOAT ── */
+    .whatsapp-float {
+      position: fixed; bottom: 2rem; right: 2rem; z-index: 200;
+      background: #25D366;
+      color: white;
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.8rem;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+      text-decoration: none;
+      animation: pulse 2s infinite;
+      transition: transform 0.2s;
+    }
+    .whatsapp-float:hover { transform: scale(1.1); }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.5); }
+      50% { box-shadow: 0 4px 35px rgba(37,211,102,0.8); }
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .hero-stats { gap: 1.5rem; }
+      .about-highlights { gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement">
+    🎉 <span>LAUNCH OFFER: 10% OFF on all orders!</span> 🚚 <span>FREE Pan-India Delivery</span> 💕 <span>Little Styles for Little Smiles</span>
+  </div>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <svg class="nav-logo-icon" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="21" cy="21" r="21" fill="rgba(255,255,255,0.1)"/>
+        <path d="M10 14h3l4 12h10l3-9H15" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="18" cy="30" r="2" fill="#F5A623"/>
+        <circle cx="26" cy="30" r="2" fill="#F5A623"/>
+        <path d="M21 18 Q21 14 25 14" stroke="#F5A623" stroke-width="2" stroke-linecap="round"/>
+        <path d="M19 11 Q21 8 23 11" stroke="#F5A623" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="nav-logo-text">Kids<span>Cart</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://wa.me/919497596110" class="nav-cta">Order Now 🛍️</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bubbles">
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✨ New Collection Available</div>
+      <h1>Little Styles for<br/><span>Little Smiles 💕</span></h1>
+      <p class="hero-tagline">Trendy & Elegant Kids Wear</p>
+      <p class="hero-sub">📍 Kondotty &nbsp;|&nbsp; 🚚 Free Pan-India Delivery &nbsp;|&nbsp; 👗 Ages 0–14 Years</p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/919497596110?text=Hi%20KidsCart!%20I%20want%20to%20order%20kids%20wear%20%F0%9F%91%97" class="btn-primary" target="_blank">
+          🛍️ Order on WhatsApp
+        </a>
+        <a href="https://www.instagram.com/kids_cart.kids/" class="btn-secondary" target="_blank">
+          📸 View on Instagram
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-number">5+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Happy Families</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Quality Assured</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">Free</div>
+          <div class="stat-label">Pan India Delivery</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories" id="categories">
+    <div class="section-header">
+      <div class="section-tag">Shop by Category</div>
+      <h2>Dress Your Little <span>Stars ⭐</span></h2>
+      <p>Adorable outfits for every occasion — from playtime to celebrations!</p>
+    </div>
+    <div class="categories-grid">
+      <a href="https://wa.me/919497596110?text=Hi!%20I%20want%20to%20see%20Girls%20Dresses" class="category-card" target="_blank">
+        <span class="category-emoji">👗</span>
+        <div class="category-name">Girls Dresses</div>
+        <div class="category-sub">Frocks & Gowns</div>
+      </a>
+      <a href="https://wa.me/919497596110?text=Hi!%20I%20want%20to%20see%20Boys%20Wear" class="category-card" target="_blank">
+        <span class="category-emoji">👕</span>
+        <div class="category-name">Boys Wear</div>
+        <div class="category-sub">Casual & Formal</div>
+      </a>
+      <a href="https://wa.me/919497596110?text=Hi!%20I%20want%20to%20see%20Ethnic%20Wear" class="category-card" target="_blank">
+        <span class="category-emoji">🥻</span>
+        <div class="category-name">Ethnic Wear</div>
+        <div class="category-sub">Lehenga & Kurta</div>
+      </a>
+      <a href="https://wa.me/919497596110?text=Hi!%20I%20want%20to%20see%20Baby%20Wear" class="category-card" target="_blank">
+        <span class="category-emoji">🍼</span>
+        <div class="category-name">Baby Wear</div>
+        <div class="category-sub">0–2 Years</div>
+      </a>
+      <a href="https://wa.me/919497596110?text=Hi!%20I%20want%20to%20see%20Party%20Wear" class="category-card" target="_blank">
+        <span class="category-emoji">🎉</span>
+        <div class="category-name">Party Wear</div>
+        <div class="category-sub">Special Occasions</div>
+      </a>
+      <a href="https://wa.me/919497596110?text=Hi!%20I%20want%20to%20see%20all%20collections" class="category-card" target="_blank">
+        <span class="category-emoji">✨</span>
+        <div class="category-name">All Collections</div>
+        <div class="category-sub">View Everything</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Why KidsCart -->
+  <section id="why-us">
+    <div class="section-header">
+      <div class="section-tag">Why Choose Us</div>
+      <h2>The <span>KidsCart</span> Promise</h2>
+      <p>We care about your little one's comfort, style, and your peace of mind</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🚚</div>
+        <h3>Free Delivery</h3>
+        <p>Free shipping across all of India. Your order reaches your doorstep safely and on time.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">👗</div>
+        <h3>Premium Quality</h3>
+        <p>Soft, skin-friendly fabrics carefully selected for your child's comfort and safety.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💰</div>
+        <h3>Best Prices</h3>
+        <p>Trendy and stylish kids wear at prices that make every parent smile too!</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔄</div>
+        <h3>Easy Returns</h3>
+        <p>Not happy? We make returns and exchanges simple, quick, and hassle-free.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10% Offer Banner -->
+  <div class="offer-banner">
+    <h2>🎉 Special Launch Offer!</h2>
+    <p>Get flat 10% OFF on your first order — Limited time only!</p>
+    <a href="https://wa.me/919497596110?text=Hi%20KidsCart!%20I%20want%20to%20claim%20the%2010%25%20launch%20offer%20%F0%9F%8E%89" class="btn-offer" target="_blank">
+      💬 Claim Offer on WhatsApp
+    </a>
+  </div>
+
+  <!-- About Us -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="section-tag">Our Story</div>
+      <h2>5 Years of <span>Dressing Little Ones</span> with Love 💕</h2>
+      <p>KidsCart was born from a passion for children's fashion and a deep understanding of what parents truly need — quality, style, and value, all in one place.</p>
+      <p>With over 5 years of experience in retail, we have built a trusted brand that hundreds of families across India rely on for their children's wardrobe. From everyday casuals to special occasion wear, every piece in our collection is handpicked with love and care.</p>
+      <p>Based in Kondotty, Kerala, we serve families across the entire nation with fast, free delivery — because every child deserves to look their best!</p>
+      <div class="about-highlights">
+        <div class="highlight">
+          <div class="highlight-num">5+</div>
+          <div class="highlight-text">Years in Retail</div>
+        </div>
+        <div class="highlight">
+          <div class="highlight-num">500+</div>
+          <div class="highlight-text">Happy Families</div>
+        </div>
+        <div class="highlight">
+          <div class="highlight-num">Pan India</div>
+          <div class="highlight-text">Free Delivery</div>
+        </div>
+        <div class="highlight">
+          <div class="highlight-num">100%</div>
+          <div class="highlight-text">Quality Check</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coming Soon -->
+  <section class="coming-soon" id="shop">
+    <div class="coming-soon-box">
+      <div class="coming-soon-icon">🚀</div>
+      <h2>Full Online Store Coming Soon!</h2>
+      <p>We are working hard to bring you an amazing online shopping experience with easy browsing, secure payments, and instant order tracking!</p>
+      <div class="coming-soon-features">
+        <span class="cs-tag">🛒 Easy Shopping Cart</span>
+        <span class="cs-tag">💳 Secure Payment</span>
+        <span class="cs-tag">📦 Order Tracking</span>
+        <span class="cs-tag">🔔 Wish List</span>
+        <span class="cs-tag">⭐ Reviews</span>
+        <span class="cs-tag">🎁 Loyalty Points</span>
+      </div>
+      <p style="font-size:0.9rem; color: var(--text-light);">Meanwhile, order instantly via WhatsApp — we respond within minutes!</p>
+      <br/>
+      <a href="https://wa.me/919497596110?text=Hi%20KidsCart!%20I%20want%20to%20shop%20%F0%9F%91%97" class="btn-primary" target="_blank" style="display:inline-flex;">
+        🛍️ Order via WhatsApp Now
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <div class="section-tag">Get in Touch</div>
+      <h2>We'd Love to <span>Hear from You!</span></h2>
+      <p>Questions? Orders? We're just a message away 💬</p>
+    </div>
+    <div class="contact-grid">
+      <a href="https://wa.me/919497596110" class="contact-card" target="_blank">
+        <div class="contact-icon">💬</div>
+        <h3>WhatsApp</h3>
+        <p>Chat with us directly</p>
+        <div class="contact-value">+91 94975 96110</div>
+      </a>
+      <a href="https://www.instagram.com/kids_cart.kids/" class="contact-card" target="_blank">
+        <div class="contact-icon">📸</div>
+        <h3>Instagram</h3>
+        <p>See our latest collections</p>
+        <div class="contact-value">@kids_cart.kids</div>
+      </a>
+      <a href="mailto:info@kidscart.kids" class="contact-card">
+        <div class="contact-icon">✉️</div>
+        <h3>Email</h3>
+        <p>Drop us a message</p>
+        <div class="contact-value">info@kidscart.kids</div>
+      </a>
+      <div class="contact-card">
+        <div class="contact-icon">📍</div>
+        <h3>Location</h3>
+        <p>Our home base</p>
+        <div class="contact-value">Kondotty, Kerala</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">Kids<span>Cart</span></div>
+    <p>Little Styles for Little Smiles 💕</p>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.instagram.com/kids_cart.kids/" target="_blank">Instagram</a>
+    </div>
+    <p>📍 Kondotty, Kerala &nbsp;|&nbsp; 🚚 Free Pan-India Delivery &nbsp;|&nbsp; 📞 +91 94975 96110</p>
+    <p style="margin-top:1rem; font-size:0.78rem; opacity:0.5;">© 2025 KidsCart. All rights reserved. | kidscart.kids</p>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/919497596110?text=Hi%20KidsCart!%20I%20want%20to%20order%20%F0%9F%91%97" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    💬
+  </a>
+
+  <script>
+    function toggleMenu() {
+      const links = document.querySelector('.nav-links');
+      links.style.display = links.style.display === 'flex' ? 'none' : 'flex';
+      links.style.flexDirection = 'column';
+      links.style.position = 'absolute';
+      links.style.top = '70px';
+      links.style.left = '0';
+      links.style.right = '0';
+      links.style.background = 'rgba(90,31,104,0.98)';
+      links.style.padding = '1rem 2rem';
+      links.style.gap = '1rem';
+    }
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.opacity = '1';
+          e.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.category-card, .feature-card, .contact-card, .highlight').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
